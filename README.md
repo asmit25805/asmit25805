@@ -31,3 +31,7 @@ GitHub issue, and an AI mentor asks you questions instead of handing you the
 fix. *Private for now.*
 
 `TypeScript` `React` `Express`
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/asmit-jaiswal)
