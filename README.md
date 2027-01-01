@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Asmit 👋
 
-<!--
-**asmit25805/asmit25805** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web apps, AI tools and, more recently, an operating system. I like
+finding out how things work underneath, and I try to be honest about what
+works and what doesn't yet.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Mendline](https://github.com/asmit25805/mendline)
+
+Finds bugs in open-source projects with AI, then tries to prove itself wrong
+before reporting them. Of the 28 reports that got a clear answer, 15 were
+accepted, across 9 projects, and 13 were rejected.
+[Every report is listed](https://github.com/asmit25805/mendline/blob/main/RESULTS.md),
+including the wrong ones.
+
+`Python` `LLMs` `GitHub API`
+
+### AetherOS
+
+A small 32-bit operating system with its own kernel, drivers and graphical
+desktop. It starts up in an emulator and has windows you can move around. It
+can't save files or run other programs yet. *Private for now.*
+
+`C` `x86 assembly` `QEMU`
+
+### FirstPR
+
+Helps beginners make their first open-source contribution. You pick a real
+GitHub issue, and an AI mentor asks you questions instead of handing you the
+fix. *Private for now.*
+
+`TypeScript` `React` `Express`
